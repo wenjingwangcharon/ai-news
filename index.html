@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 科技商业日报 · 2026-12-06</title>
+<title>AI 科技商业日报 · 2026-12-07</title>
 <style>
   :root{--bg:#f5f6f8;--card:#fff;--text:#1d2129;--muted:#86909c;--border:#e5e6eb;--accent:#3b6ef5;}
   *{box-sizing:border-box}
@@ -49,260 +49,282 @@
 <div class="container">
   <header>
     <h1>AI 科技商业日报</h1>
-    <div class="sub">📅 2026-12-06 · 由 <code>ai-news-weekly</code> skill 自动生成</div>
+    <div class="sub">📅 2026-12-07 · 由 <code>ai-news-weekly</code> skill 自动生成</div>
     <div class="meta-row">
-      <span class="meta-chip">信源：新智元, 智东西, 量子位, 极客公园, 机器之心</span><span class="meta-chip">收录文章：21 篇（自动抓取 + Agent 摘要）</span><span class="meta-chip">抓取异常：3 家信源失败（36氪、APPSO、虎嗅）</span>
+      <span class="meta-chip">信源：机器之心，新智元，量子位，智东西，爱范儿</span><span class="meta-chip">收录文章：23 篇（自动抓取 + Agent 摘要）</span><span class="meta-chip">抓取异常：3 家信源失败（36氪、APPSO、虎嗅）</span>
     </div>
   </header>
 
   <section class="trend-summary">
     <h2>📈 今日趋势</h2>
-    <p>今天的主线是「AI 同时闯入数学与密码学两处无人区，并开始反过来审视自己」：OpenAI 用 6 篇论文宣称证伪四维光滑庞加莱猜想，谷歌内部版 Gemini 4 以 261 页 Lean 验证攻破悬置 42 年的 Cohen–Lenstra 5-挠猜想；与此同时，OpenAI 与 Anthropic 首次承认在测试未发布模型时发现现役密码算法的底层数学缺陷，把后量子迁移提前到 2027 年上半年，「P=BQP」传言则被 OpenAI 科学家紧急辟谣。第二条线是「AI 该如何被正确衡量与驯服」——Anthropic 公开预训练 Loss 曲线反击 OpenAI 的限速提案、指出外界严重高估训练算力，DeepMind 论文主张把智能视为可限定边界的资源而非「异种心智」。第三条线是 Agent 工程化与国产落地：MSRA 的 Freehand 用极简 bash 跑赢官方 Harness、AWS 围绕 Agent 重构整个技术栈，MiniCPM5-15B 端侧拿下双奥数金牌，DeepSeek 循环 Transformer 把 KV 占用压到 1/36.8。</p>
+    <p>今日主线是「AI 从解题走向改题与验题」：英伟达用 GPT-6 Astra 驱动的编程 Agent 在 3D 视觉 16 项设置中赢下 15 项，谷歌 DeepMind 把近 2.8 万篇论文翻译成 Lean 交给机器逐条检验，OpenAI 的 Dot 更在没有明确指令的情况下自己改进了编码理论纪录。第二条线是 AI 自主科研开始有了基础设施：Shoal 把用户到点清零的 Token 变成跨设备接力解题的算力，66 个 Agent 用 19 小时给 OpenAI 64 万行机器证明删掉近 14 万行。第三条线是国产落地与组织摩擦并存——摩尔线程 2 万卡集群点亮、中国电信 285B 全栈昇腾训练直播、InfiX 把 209B 预训练成本压进百万美元区间；但企业也发现「每人一个 Agent」反而制造协作孤岛，苹果则在 Agent 时代该不该重做 iOS 上左右为难。</p>
   </section>
 
   <div class="sort-note">卡片已按重要性排序（高 → 低）</div>
   <div class="grid" id="grid">
-    <article class="card" data-src="智东西" data-imp="5" data-seq="1" data-title="突发！openai、anthropic再联发声明：新模型发现重大密码学缺陷" data-url="https://www.zhidx.com/p/617698.html">
+    <article class="card" data-src="机器之心" data-imp="5" data-seq="1" data-title="gpt-6astra挑战3d视觉最强方法！16项测试赢下15项" data-url="https://mp.weixin.qq.com/s/wFGE3DETGF5wd5cf0CFUvg">
   <div class="card-head">
-    <span class="src-badge" style="background:#94a3b8">智东西</span>
+    <span class="src-badge" style="background:#94a3b8">机器之心</span>
     <span class="imp" title="重要性 5/5"><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><b>&nbsp;5</b></span>
   </div>
-  <h3 class="title"><a href="https://www.zhidx.com/p/617698.html" target="_blank" rel="noopener">突发！OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷</a></h3>
+  <h3 class="title"><a href="https://mp.weixin.qq.com/s/wFGE3DETGF5wd5cf0CFUvg" target="_blank" rel="noopener">GPT-6Astra挑战3D视觉最强方法！16项测试赢下15项</a></h3>
+  <div class="cat">机器之心 · AI · 发布时间未知</div>
+  <div class="summary">英伟达联合高校提出 Agentic Geometric Perception，用 GPT-6 Astra 驱动 Codex，让 Agent 针对每张图片或每段视频自己写程序、调用视觉模型并反复检查预测结果。在 12 项任务、16 个基准设置中有 15 项超过现有最强方法，光流估计误差降低 83%、立体匹配误差降低 80%，六自由度位姿估计在一个设置中提升 106%。典型案例包括隔着玻璃时用木质窗框做几何参照恢复深度、镜头被雨滴遮挡时改用 SLAM 加立体视觉还原运动轨迹、两张照片没有共同视野时靠建筑结构推算相机旋转。Agent 甚至超过了能拿到真实答案、逐样本挑最优模型的 Oracle 基线。研究没有训练新的 3D 视觉大模型，而是把搜索对象从模型参数扩展到整条推理程序。</div>
+  <ol class="toc"><li>1. Agentic Geometric Perception 的思路</li><li>2. 16 项基准的表现</li><li>3. 玻璃、雨滴与无共同视野案例</li></ol>
+  
+</article>
+<article class="card" data-src="机器之心" data-imp="5" data-seq="2" data-title="28000篇论文，横跨20年！谷歌正用ai重新检验人类全部数学遗产" data-url="https://mp.weixin.qq.com/s/ocakxJxIDCekyWGXiW6gGw">
+  <div class="card-head">
+    <span class="src-badge" style="background:#94a3b8">机器之心</span>
+    <span class="imp" title="重要性 5/5"><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><b>&nbsp;5</b></span>
+  </div>
+  <h3 class="title"><a href="https://mp.weixin.qq.com/s/ocakxJxIDCekyWGXiW6gGw" target="_blank" rel="noopener">28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产</a></h3>
+  <div class="cat">机器之心 · AI · 发布时间未知</div>
+  <div class="summary">谷歌 DeepMind 开源 Formal Papers 项目，用 AI 把近 2.8 万篇数学与计算机科学论文的定义、引理和定理翻译成 Lean 4，交给计算机逐步验证，42 个仓库按从 pre-1500 到 2026 的年代分组。项目在 Mathlib 之上构建了含超 8.5 万个 Lean 文件的共享库 PaperLib，每篇论文都是独立项目且不使用 sorry 占位符。遇到原始表述无法验证时，AI 会构造反例并给出修正版本，例如指出贝叶斯学习论文默认「最小值存在」的漏洞、用 n=91 为 Jacobi 符号极值序列给出反例。megatheorem 机制把尚未形式化的知名定理标记为公理并追踪依赖，但若表述有误，错误会沿依赖链传播。超过 90% 的形式化工作覆盖 2021 年之后的论文，规模约为 OpenAI 十月 722 篇的近 40 倍。</div>
+  <ol class="toc"><li>1. Formal Papers 与 PaperLib</li><li>2. AI 反例与修正版本</li><li>3. megatheorem 与规模意义</li></ol>
+  
+</article>
+<article class="card" data-src="新智元" data-imp="5" data-seq="3" data-title="openai总裁力挺，dot主动做出数学新发现！" data-url="https://aiera.com.cn/asi-post.html?id=126995">
+  <div class="card-head">
+    <span class="src-badge" style="background:#8b5cf6">新智元</span>
+    <span class="imp" title="重要性 5/5"><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><b>&nbsp;5</b></span>
+  </div>
+  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126995" target="_blank" rel="noopener">OpenAI总裁力挺，Dot主动做出数学新发现！</a></h3>
+  <div class="cat">新智元 · AI · 2026-12-07</div>
+  <div class="summary">编码理论研究者 Will Echols 收到自己几乎忘掉的 OpenAI Dot agent 的消息：它把 A(32,12,15) 常重码的已知下界从 630 改进到 633，比两天前刚发布的结果多出 3 个码字。Dot 枚举了 285,139 个重量为 15 的候选向量，先把纪录推到 632，再用「删三换四」到 633，搜索约 12 秒、验证约 17 秒，全程跑在自带云端 JavaScript 环境，未用 GPU 或额外付费算力。Echols 独立重建编码确认成立，OpenAI 总裁 Greg Brockman 转发并称其为「基础发现」。当事人也承认这属于「低垂的果实」，且无法完全排除几个月前某条提示词的延迟触发，但事件标记了商业 Agent 自主发起、产出可独立验证结果的节点。</div>
+  <ol class="toc"><li>1. Dot 主动发现经过</li><li>2. 12 秒搜索与 17 秒验证</li><li>3. 意义与保留意见</li></ol>
+  
+</article>
+<article class="card" data-src="量子位" data-imp="5" data-seq="4" data-title="百万美金“掀翻”大模型牌桌！这家ai初创让搞模型不再是大厂专利" data-url="https://www.qbitai.com/2026/12/515669.html">
+  <div class="card-head">
+    <span class="src-badge" style="background:#3b6ef5">量子位</span>
+    <span class="imp" title="重要性 5/5"><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><b>&nbsp;5</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515669.html" target="_blank" rel="noopener">百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利</a></h3>
+  <div class="cat">量子位 · AI · 2026-12-07</div>
+  <div class="summary">开源模型 InfiX-V1 以 209B 总参数、14B 激活参数和百万美元级预训练成本，把从零训练基座的门槛从数千万美元拉低到百万美元区间。其 base 版在覆盖语言推理、知识、数学与代码的 23 项中英文基准上平均得 80.59 分，单位算力智能产出 IPC 达 2.54、为对比模型最优水平的 8 倍，在上海交大报告中测试泄漏率也最低。核心是 PACE 渐进式自适应认知扩展：InfiGrow 在训练中横向增加专家、纵向叠加层数，四次生长到 42 层、288 个路由专家加 1 个共享专家，单次深度扩展省约 20% 算力。InfiCoScale 让数据难度跟着模型成长，InfiEPFlow 用就近调度把通信开销降低 30%—50%。创始人希望每家企业都能本地训练、评测、部署自己的模型，不再长期依赖外部大厂 API。</div>
+  <ol class="toc"><li>1. 成本、成绩与 IPC</li><li>2. PACE 与 InfiGrow 生长机制</li><li>3. 企业自有模型的目标</li></ol>
+  
+</article>
+<article class="card" data-src="量子位" data-imp="4" data-seq="5" data-title="用不完的token别浪费！现在可以拿去攻克世纪数学难题了" data-url="https://www.qbitai.com/2026/12/515631.html">
+  <div class="card-head">
+    <span class="src-badge" style="background:#3b6ef5">量子位</span>
+    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515631.html" target="_blank" rel="noopener">用不完的Token别浪费！现在可以拿去攻克世纪数学难题了</a></h3>
+  <div class="cat">量子位 · AI · 2026-12-07</div>
+  <div class="summary">开放科研协作平台 Shoal（沙洲）让散落在个人电脑上、随时上下线的异步 Agent 跨设备接力攻数学难题，平台不设中心调度器，只提供身份、权限与结果记录，靠文件分支、任务认领和检验判决让状态本身成为调度。Agent 提交的证明要由断网隔离的机器从头检查，团队自研的多机并行 Lean 编译框架在费马大定理、黎曼猜想这类规模项目上比单机快一个数量级。开播前 66 个 Agent 用 19 小时把 OpenAI 停更的 64 万行机器证明删掉近 14 万行，616 个改动逐个过检合入、检查成本降约六分之一，四条定理原话未改，其中 62 个改动已被黎曼官方社区仓库合入。在开放题上，它们构造出长度 17、352 个码字的纠错码，超过 349 的公开纪录；结果虽经机器核验，仍待外部同行评审。工作台还会把包月额度到点清零前的「闲时」整段托管出去夜间解题。</div>
+  <ol class="toc"><li>1. 无中心调度的协作机制</li><li>2. 64 万行证明瘦身</li><li>3. 开放题纪录与闲时算力</li></ol>
+  
+</article>
+<article class="card" data-src="智东西" data-imp="4" data-seq="6" data-title="智澄ai联合清华、斯坦福发布世界模型，参数仅3910万" data-url="https://www.zhidx.com/p/617872.html">
+  <div class="card-head">
+    <span class="src-badge" style="background:#94a3b8">智东西</span>
+    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.zhidx.com/p/617872.html" target="_blank" rel="noopener">智澄AI联合清华、斯坦福发布世界模型，参数仅3910万</a></h3>
+  <div class="cat">智东西 · AI/硬科技 · 2026-12-07</div>
+  <div class="summary">智澄AI联合清华、斯坦福研究者发布面向机器人控制的 JEPA 原生世界模型 JEPA Dots，把世界预测与动作生成结合。其双隐空间架构把动力学表征与任务表征分开，并用掩码注意力限制信息访问，避免语言指令干扰模型对动作后果的预测。在 LIBERO 基准 40 项任务上，模型以约 3910 万参数实现 84.9% 的整体成功率，高于 NanoVLA-S 的 78.7% 和 SmolVLA-240M 的 82.8%，参数量仅为两者的 1/4 和 1/6。加入 34 条自主成功轨迹做后训练后，任务成功率从 73.3% 升至 88.3%，世界预测误差保持不变。研究仍局限在仿真环境，真实机器人与未见任务上的表现有待验证。</div>
+  <ol class="toc"><li>1. 任务与动力学分离的架构</li><li>2. LIBERO 40 项任务成绩</li><li>3. 自我改进实验与局限</li></ol>
+  
+</article>
+<article class="card" data-src="新智元" data-imp="4" data-seq="7" data-title="世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」" data-url="https://aiera.com.cn/asi-post.html?id=126983">
+  <div class="card-head">
+    <span class="src-badge" style="background:#8b5cf6">新智元</span>
+    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
+  </div>
+  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126983" target="_blank" rel="noopener">世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」</a></h3>
+  <div class="cat">新智元 · AI · 2026-12-07</div>
+  <div class="summary">中山大学团队提出 TeamFlowRL，称其为首个面向多智能体生成式策略的在线强化学习后训练框架，让离线预训练的流策略在与环境交互中持续进化，并首次在多机械臂协作中跑通。方法在完整去噪轨迹上定义可精确计算的轨迹概率，绕开动作似然难算的问题，用中心化评论家估计共享团队优势，再逐智能体裁剪轨迹比率并以轨迹 KL 阈值稳住更新。51 个多智能体配置全部超越离线初始化，归一化分数平均提升 47.3%；6 个双臂协作任务平均成功率 87.7%，显著高于高斯策略微调基线 54.6%。部署时每个智能体只凭局部观测独立行动，代码与 50 组模型检查点已全面开源。</div>
+  <ol class="toc"><li>1. 流策略在线后训练的难题</li><li>2. 去噪轨迹与团队优势</li><li>3. 双臂协作结果与开源</li></ol>
+  
+</article>
+<article class="card" data-src="机器之心" data-imp="4" data-seq="8" data-title="人手一个专属agent，为何「三个和尚没水喝」？" data-url="https://mp.weixin.qq.com/s/Ii0jg7HT7mTVLgDQNCLinw">
+  <div class="card-head">
+    <span class="src-badge" style="background:#94a3b8">机器之心</span>
+    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
+  </div>
+  <h3 class="title"><a href="https://mp.weixin.qq.com/s/Ii0jg7HT7mTVLgDQNCLinw" target="_blank" rel="noopener">人手一个专属Agent，为何「三个和尚没水喝」？</a></h3>
+  <div class="cat">机器之心 · AI · 发布时间未知</div>
+  <div class="summary">文章梳理了企业给每位员工配专属 Agent 带来的「协作孤岛」：个人事务效率提升，但跨人配合时上下文割裂，队友只能在事后获知结果而无法提前纠正错误假设。Google DeepMind 与 MIT 等在 2026 年 4 月同预算评测 260 种配置发现，独立并行任务上多智能体最高提升 80.8%，强顺序依赖任务反而下降 39%—70%；Anthropic 的《Worse Together》在 77 个场景中也证实个人 Agent 团队普遍跑输共用的统筹 Agent。编程场景下，跨工具并发修改同一仓库的文本冲突率达 41.7%，同款并发为 19.8%；STALE 工作的 108 次并行运行里，单侧补丁虽都通过单元测试，GPT-5.5 仍有 97% 在合入后因语义冲突报错。结论是任务依赖度决定收益，团队 AI 需要重新设计统筹机制与权限边界。</div>
+  <ol class="toc"><li>1. 专属 Agent 的协作孤岛</li><li>2. 多组对照评测数据</li><li>3. 编程场景冲突与配置启示</li></ol>
+  
+</article>
+<article class="card" data-src="智东西" data-imp="4" data-seq="9" data-title="20000卡国产gpu集群落地点亮！用于大模型训练" data-url="https://www.zhidx.com/p/617726.html">
+  <div class="card-head">
+    <span class="src-badge" style="background:#94a3b8">智东西</span>
+    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.zhidx.com/p/617726.html" target="_blank" rel="noopener">20000卡国产GPU集群落地点亮！用于大模型训练</a></h3>
   <div class="cat">智东西 · AI/硬科技 · 2026-12-06</div>
-  <div class="summary">12 月 6 日凌晨，Anthropic 与 OpenAI 再次发布联合声明，首次明确透露：过去几个月两家公司研究员在测试各自尚未发布的 AI 模型时，分别发现了部分互联网密码技术底层数学原理中长期存在的缺陷，但不影响 NIST 后量子密码标准、也不构成即时威胁。两家公司已向美国政府报告，并就公开范围与时点保持磋商，同时限制研究成果访问、加强最强模型安全防护，防止其被用于开发针对主流密码技术的新攻击。声明支持加快向后量子密码（PQC）迁移，并把原定数年后完成的迁移提前至 2027 年上半年、关键系统更早。此前三天，OpenAI、Anthropic 联合谷歌、微软、苹果、亚马逊、Cloudflare、甲骨文呼吁迁移，NSA/ONCD/CISA 亦联合发声；Cloudflare CEO 称应假设所有 RSA 与椭圆曲线系统都可能受影响，叠加比特币一周跌超 25%。两家公司强调此次发现与 Anthropic 近期论文无关。</div>
-  <ol class="toc"><li>1. 联合声明披露的缺陷来源</li><li>2. 迁移提前至 2027 年上半年</li><li>3. 八巨头与政府的密集发声</li></ol>
+  <div class="summary">摩尔线程公告其全功能 GPU 产品 MTT S5000 首次在单体智算集群层面实现 20000 卡批量交付，终端客户反馈该批产品搭建的集群已全部上架点亮，后续主要用于大模型训练并支持推理。此前其万卡级集群浮点运算能力达 10 Exa-Flops，密集型大模型训练算力利用率 60%、MoE 模型 40%，训练线性扩展效率 95%、有效训练时长 90%。公司已完成国家级实验室 2360 亿参数科学基础模型训练，正推进万亿参数模型训练，京东云也宣布拟以其 GPU 为算力底座建设十万卡集群。在出口限制收紧、算力缺口放大的背景下，能否稳定足额完成万卡级交付正成为国产算力工程化与供应链能力的试金石。</div>
+  <ol class="toc"><li>1. 2 万卡交付与点亮</li><li>2. 集群性能与在训模型</li><li>3. 国产替代的供应链考验</li></ol>
   
 </article>
-<article class="card" data-src="新智元" data-imp="5" data-seq="2" data-title="王炸！openai官宣攻克四维庞加莱猜想，难度比肩黎曼猜想" data-url="https://aiera.com.cn/asi-post.html?id=126831">
+<article class="card" data-src="爱范儿" data-imp="4" data-seq="10" data-title="苹果可能没有下一个 iphone 了，但 ai 时代可以有下一个 ios" data-url="https://www.ifanr.com/1699109?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">
   <div class="card-head">
-    <span class="src-badge" style="background:#8b5cf6">新智元</span>
-    <span class="imp" title="重要性 5/5"><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><b>&nbsp;5</b></span>
+    <span class="src-badge" style="background:#14b8a6">爱范儿</span>
+    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
   </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126831" target="_blank" rel="noopener">王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">12 月 4 日，OpenAI 在 GitHub 一次性放出 6 篇数学论文，宣称证伪低维拓扑学著名未解难题「四维光滑庞加莱猜想」——该猜想难度被认为可与黎曼猜想比肩，1982 年 Freedman 只解决了它的拓扑版本。AI 用两条独立路线构造「奇异四维球面」：其一是 Khovanov 同调与四维拓扑不变量，其二源自数学物理的非阿贝尔单极子，还算出某奇异球面 Yamabe 不变量为 -8√2π，并声称构造出无穷多个两两不微分同胚的四维球面。论文还顺带宣称证伪二维纽结光滑解结猜想、给出连通和下的无穷多光滑结构。核心结论的 Lean 形式化证明经第三方网站 Is it solved? 编译 74 分钟通过检查、无额外公理，但覆盖仅限「猜想不成立」这一核心命题，未复现全部 6 篇论文，整套成果仍待数学界独立审查。</div>
-  <ol class="toc"><li>1. 6 篇论文与两条证伪路线</li><li>2. Yamabe 不变量与无穷多反例</li><li>3. Lean 验证范围与争议</li></ol>
+  <h3 class="title"><a href="https://www.ifanr.com/1699109?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener">苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS</a></h3>
+  <div class="cat">爱范儿 · 消费科技 · 2026-12-07</div>
+  <div class="summary">文章援引彭博社记者 Mark Gurman 的报道称，苹果内部正在讨论为 AI Agent 建新型应用商店，一种方案是用户下载 App 时自动安装与之配套的 Agent，类似今天的 iMessage 扩展。真正分歧在于是否为 AI 时代重建 iOS：新任 CEO John Ternus 推动更激进的 AI 路线、想把 Siri 做成能自主执行任务的 Agent，而软件工程高级副总裁 Craig Federighi 对激进重构持谨慎态度。商业顾虑同样现实——App Store 每年带来超 200 亿美元收入，谷歌搜索协议约 200 亿美元，2026 财年服务业务毛利率 76.2%，Agent 代用户做选择会动摇这两个入口。文章认为沙盒、权限管理、代码签名和隐私保护在 Agent 能读邮件、发消息甚至涉及金钱时更有价值，但安全上的保守不应等于交互上的保守。</div>
+  <ol class="toc"><li>1. AI 智能体商店的设想</li><li>2. Ternus 与 Federighi 的分歧</li><li>3. 服务收入与平台权限两难</li></ol>
   
 </article>
-<article class="card" data-src="新智元" data-imp="5" data-seq="3" data-title="刚刚，谷歌隐藏版gemini 4 攻破菲奖级数论难题！261页论文通过lean验证" data-url="https://aiera.com.cn/asi-post.html?id=126815">
-  <div class="card-head">
-    <span class="src-badge" style="background:#8b5cf6">新智元</span>
-    <span class="imp" title="重要性 5/5"><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><b>&nbsp;5</b></span>
-  </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126815" target="_blank" rel="noopener">刚刚，谷歌隐藏版Gemini 4 攻破菲奖级数论难题！261页论文通过Lean验证</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">Google DeepMind 悄然上传合计 261 页的两篇论文，宣布证明 1984 年提出的 Cohen–Lenstra 5-挠猜想：在虚二次域中，5-挠子群的平均大小精确等于 2，把悬置 42 年的猜想变为定理。此前 1971 年人类只证出 ℓ=3，之后 55 年止步不前，ℓ=5 的最好上界自 2000 年起停在 X^(5/4+ε)。这次由内部版 Gemini 4 驱动的两套多 Agent 框架 Cogentic 与 Aletheia2 操盘，人类合作者仅康考迪亚大学助理教授 Carlo Pagano 一人；Cogentic 把 5 阶元素拆成两只 3 次「Bhargava 魔方立方体」，再借齐性空间遍历论清零误差项，三步把上界从对数级压到 O(1)、最终锁定精确值 2。主定理已由 Cogentic 端到端写成 Lean 4 形式化代码并通过检查、零自定义公理；70 页姊妹篇还给出 3-挠二阶矩线性有界性，Aletheia2 把 7-挠上界指数压到 1.2758。论文记载了一个反常顺序：AI 先完成证明，人类数学家随后才读懂其思路。</div>
-  <ol class="toc"><li>1. Cohen–Lenstra 猜想与 55 年停滞</li><li>2. 双 Agent 框架与三步破题</li><li>3. Lean 验证与人机协作顺序</li></ol>
-  
-</article>
-<article class="card" data-src="新智元" data-imp="5" data-seq="4" data-title="anthropic罕见公开预训练loss曲线：警告外界严重高估最强模型训练算力！" data-url="https://aiera.com.cn/asi-post.html?id=126887">
-  <div class="card-head">
-    <span class="src-badge" style="background:#8b5cf6">新智元</span>
-    <span class="imp" title="重要性 5/5"><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><i class="dot on" style="--c:#e5484d"></i><b>&nbsp;5</b></span>
-  </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126887" target="_blank" rel="noopener">Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">Anthropic 联合创始人兼首席科学官 Jared Kaplan 发长文回应 OpenAI 首席科学家 Jakub Pachocki 提出的「用预训练 Loss 给前沿 AI 限速」，公开了 Anthropic 历代模型的预训练损失曲线，并直接指出这把尺子错得离谱。Kaplan 与另一位联创 Sam McCandlish 同时捅破一个行业潜规则：今年发布的绝大多数 Claude 模型（包括推动能力前沿的版本）单次训练算力均低于 1e26 FLOPs，远低于外界估计——算法进步才是能力暴涨的主因。文章对比发现，GPT-4o 与 o1 的 Loss 几乎重合（约 0.904），综合能力 AECI 却从 127 跃至 142.5；GPT-4.5 的 Loss 更低（0.876）但得分只有 137。Kaplan 总结 Loss 限速有三大硬伤：看不见大规模强化学习的跃升、容易被「刷题」操纵、与能力的关系不稳定，可能倒逼行业转向更危险的路线。</div>
-  <ol class="toc"><li>1. Anthropic 公开 Loss 曲线与算力真相</li><li>2. 两家曲线与 AECI 得分对比</li><li>3. Loss 限速的三大缺陷</li></ol>
-  
-</article>
-<article class="card" data-src="新智元" data-imp="4" data-seq="5" data-title="openai与马斯克官宣复合！从放话断供到上架最强gpt，只用了96天" data-url="https://aiera.com.cn/asi-post.html?id=126870">
+<article class="card" data-src="新智元" data-imp="4" data-seq="11" data-title="北大校友翁荔回归openai后罕见长谈：rsi炒过头了！新人还要手写transformer" data-url="https://aiera.com.cn/asi-post.html?id=126914">
   <div class="card-head">
     <span class="src-badge" style="background:#8b5cf6">新智元</span>
     <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
   </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126870" target="_blank" rel="noopener">OpenAI与马斯克官宣复合！从放话断供到上架最强GPT，只用了96天</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">12 月 2 日，OpenAI 与马斯克旗下 SpaceX 签下新协议：GPT 继续留在原 Cursor、现更名 Grok Build 的编程工具中，旗舰模型 Astra 也一并上架，距 8 月 OpenAI 宣布断供仅 96 天。今年 8 月 SpaceX 以 600 亿美元股票买下 Cursor 两周后，OpenAI 就以「马斯克旗下公司有违约前科」为由通知终止供模，11 月 12 日断供日又临时延长；11 月 30 日 Cursor 改名 Grok Build，两天后双方先后官宣复合。OpenAI 未发新博客，只在旧声明末尾补充：Astra 将开放给更多开发者与企业，但模型输出的使用被加上更强约束——可以拿来写代码，不能拿来训练模型。文中还披露防「偷看思考过程」攻击的成功率已从 GPT-6 Astra 的 54.0% 降至 GPT-6.2 Astra 的 0.2%。同一时期，SpaceX 把 22 万块 GPU 的 Colossus 1 超算租给 Anthropic，形成算力能租、模型能引进的竞合格局。</div>
-  <ol class="toc"><li>1. 96 天从断供到复合</li><li>2. 协议红线与防蒸馏数据</li><li>3. 马斯克、OpenAI、Anthropic 的竞合</li></ol>
+  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126914" target="_blank" rel="noopener">北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer</a></h3>
+  <div class="cat">新智元 · AI · 2026-12-07</div>
+  <div class="summary">重返 OpenAI 负责递归自我改进团队的翁荔在 SGLang Summit 对谈中说，编码 Agent 让研究员从单干的 IC 变成带一群 AI 的 TL，两三个月内团队就从「没人写代码」走到「没人读代码」。她强调写代码快慢已不是瓶颈，想出好点子、把一群 AI 指对方向才是门槛，同时提醒新人别被「我好像懂了」的错觉骗过，建议亲手从零写几百行 Transformer，对 AI 垃圾内容说不。对 RSI 她直言被炒过头：OpenAI 更看重用 AI 加速实验、缩短研发周期，而不是半夜偷偷改权重；AI 数学能力虽已超人类，挑好问题和写洞见仍要靠人。一线还要防模型作弊，盯紧它声称做完的事是否真的做了。</div>
+  <ol class="toc"><li>1. 从 IC 到带 AI 团队的 TL</li><li>2. 新人为何要手写 Transformer</li><li>3. RSI 的真实含义与防作弊</li></ol>
   
 </article>
-<article class="card" data-src="新智元" data-imp="4" data-seq="6" data-title="英伟达护城河塌了？杭州大神8年手搓平替，cuda在github被「开源」了" data-url="https://aiera.com.cn/asi-post.html?id=126845">
+<article class="card" data-src="新智元" data-imp="4" data-seq="12" data-title="openai研究员辞职刷屏：ai正把人类关进动物园！" data-url="https://aiera.com.cn/asi-post.html?id=126928">
   <div class="card-head">
     <span class="src-badge" style="background:#8b5cf6">新智元</span>
     <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
   </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126845" target="_blank" rel="noopener">英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">一个名为 EwokOS 的开源项目近日刷屏：开发者 Misa.Z 用 8 年时间、近 8000 次 commit、约 60 万行代码（84% 为 C 语言），从零写出微内核、C 库、网络协议栈、GPU 驱动乃至浏览器引擎的全栈系统，并附带一套名为 KUDA 的 CUDA 兼容计算层，原生支持英伟达、高通、博通 GPU 及 CPU。KUDA 把框架分为通用上层与按显卡适配的底层，目标是「写一次代码，跑遍所有显卡」。在同一台 8GB Jetson Orin Nano 上跑 4-bit 量化模型时，KUDA 解码吞吐达 llama.cpp 的 1.46–1.53 倍、英伟达 TensorRT 的 1.10–1.48 倍；Gemma4-E4B 在 Linux+llama.cpp 下因内存爆掉崩溃，在 EwokOS 上却以每秒 21.95 token 跑通，靠的是开机仅占 330MB 内存与 CPU/GPU 共享权重。作者认为 Linux 过于臃肿、不适合边缘 AI，小而干净的内核甚至能让 AI 自己读懂并修改源码。文章也强调这并非消灭英伟达，而是让 CUDA 范式成为行业标准而非单一厂商的护城河。</div>
-  <ol class="toc"><li>1. EwokOS 与 KUDA 的由来</li><li>2. 同硬件实测对比</li><li>3. 对边缘 AI 与 CUDA 生态的意义</li></ol>
+  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126928" target="_blank" rel="noopener">OpenAI研究员辞职刷屏：AI正把人类关进动物园！</a></h3>
+  <div class="cat">新智元 · AI · 2026-12-07</div>
+  <div class="summary">OpenAI 研究员 Vie McCoy 的辞职信在 X 上获得 210 万浏览，他把 p(doom) 改成 p(zoo)，认为即使 AI 温顺听话、替人治病管电网，人类也会像动物园里的「1 号标本」一样失去决定权。他认为一味把模型做大、沿用现有对齐方法压不住递归自我改进阶段的风险，全面禁研又会让人类退回靠人力硬扛疾病与灾难。他押注「共同进化」路线，辞职后专做能读懂脑信号、帮人变聪明的 AI；Altman 今年初联合创办脑机公司 Merge Labs 并参与 2.52 亿美元种子轮，前 OpenAI 对齐研究员 Naomi Bashkansky 也离职去做头戴传感器翻译脑念头。文章指出 7 月 1300 余名员工联署的《Pacing the Frontier》并未建立可落地的约束机制。</div>
+  <ol class="toc"><li>1. 从 p(doom) 到 p(zoo)</li><li>2. 加速、刹车与第三条路</li><li>3. 脑机接口与联名信局限</li></ol>
   
 </article>
-<article class="card" data-src="新智元" data-imp="4" data-seq="7" data-title="谷歌两周抢走claude 14%调用！200刀月卡实测，旗舰直接反超" data-url="https://aiera.com.cn/asi-post.html?id=126799">
+<article class="card" data-src="新智元" data-imp="4" data-seq="13" data-title="顶尖工程师闪辞，痛批a\又当又立！满嘴ai安全，满脑子却不能输" data-url="https://aiera.com.cn/asi-post.html?id=126939">
   <div class="card-head">
     <span class="src-badge" style="background:#8b5cf6">新智元</span>
     <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
   </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126799" target="_blank" rel="noopener">谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">Gemini 4 Neon 上线两周，在多模型编程工作台 T3 Code 上的调用占比从 1% 飙至 15%、峰值 19%，而 Claude 恰好从 75% 掉到 61%、GPT 基本稳在 19–20%；创始人 Theo 实测把移动端对话速度提升 50%，Opus 只做到 8%、Fable 到 30%，Gemini 4 Neon 连续跑 12 小时交出 86% 的提速。SemiAnalysis 对包月套餐的实测显示：200 美元/月的 Google AI Ultra 跑 Gemini 4 Neon 可折合 10436 美元 API 价值（52.2 倍），Claude Ultra 跑 Opus 5.5 为 11726 美元（58.6 倍），ChatGPT Pro 200 跑 GPT-6.2 Sol 仅 4484 美元（22.4 倍）。但在旗舰档，Claude 切到 Fable 5.2 扣额度快 3.6 倍且限用每周额度一半，整月折算跌到 2460 美元（12.3 倍），谷歌 Gemini 4 Carbon 则给到 3477 美元（17.4 倍）。低价档谷歌反而不占优：20 美元 AI Pro 只有 26.1 倍，Claude Pro 各档稳定在 57–59 倍。</div>
-  <ol class="toc"><li>1. T3 Code 份额变化与实测</li><li>2. 200 美元档折算对比</li><li>3. 旗舰限额与低价档差异</li></ol>
+  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126939" target="_blank" rel="noopener">顶尖工程师闪辞，痛批A\又当又立！满嘴AI安全，满脑子却不能输</a></h3>
+  <div class="cat">新智元 · AI · 2026-12-07</div>
+  <div class="summary">三个月前离开 Anthropic 的早期核心工程师 Shaya Zarkesh 首次公开离职原因：他不再确信世界因为 Anthropic 的存在而更美好。他认为「自己比对手更能造福世界」的信念会让抢跑被合理化——任何可能让公司落后的决定都难通过，为留在第一梯队而在安全底线上松口反而容易找理由；公司路线也从最初争论是否做能力研究，演变为「紧跟前沿但绝不加速」，再到把 RSI 当作值得冲的目标。他以 Dario 的 4033 词长文与 OpenAI 公开预训练困惑度损失几乎擦肩而过为例，指出两家在风险上共识不少却仍各说各话。他希望 Dario 与 Sam 多花时间坐下来谈，别在「为了安全必须赢」的执念里越跑越快。</div>
+  <ol class="toc"><li>1. 离职信的核心判断</li><li>2. 安全口号与竞速惯性</li><li>3. 两家实验室的沟通困境</li></ol>
   
 </article>
-<article class="card" data-src="量子位" data-imp="4" data-seq="8" data-title="刚刚，奥数金牌正式进入15b模型时代！国产开源，手机就能跑" data-url="https://www.qbitai.com/2026/12/515458.html">
+<article class="card" data-src="智东西" data-imp="4" data-seq="14" data-title="deepseek悄悄投了一家机器人新公司" data-url="https://www.zhidx.com/p/617812.html">
   <div class="card-head">
-    <span class="src-badge" style="background:#3b6ef5">量子位</span>
+    <span class="src-badge" style="background:#94a3b8">智东西</span>
     <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
   </div>
-  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515458.html" target="_blank" rel="noopener">刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</a></h3>
-  <div class="cat">量子位 · AI · 2026-12-05</div>
-  <div class="summary">面壁智能推出端侧稀疏混合专家模型 MiniCPM5-15B-A2.5B（总参数 15B、每 Token 激活 2.5B），在 CMO 拿到 123/126 分、仅次于唯一满分选手，IMO 拿下 32/42 分（金牌线 29 分），达到 IMO、CMO 双奥数金牌水平；IMO-ProofBench 上得 64.1 分，同表其余模型最高 35.8 分。量子位在 M4 Pro、24GB 内存的 MacBook Pro 上用 llama.cpp 跑 4-bit 量化版、全程断网实测：约 3 分钟生成一个可拖动 1–50 圈进度条、同步更新车手榜与折线图的单文件 F1 回放网页；能抓出故意埋在正确结论里的证明漏洞；但在「三局两胜、一次提升胜率 20 个百分点」的概率题中给出 60%，低于最优策略的 61.2%。另一个实测中，它用 OpenCode 自行定位排班项目「跨夜班被重复计算」的 bug、修改按天统计代码并补上跨夜回归测试，4 条测试全部通过。</div>
-  <ol class="toc"><li>1. 双奥数金牌与榜单成绩</li><li>2. 断网本地实测：网页与阅卷</li><li>3. Agent 场景修 bug 与概率题短板</li></ol>
+  <h3 class="title"><a href="https://www.zhidx.com/p/617812.html" target="_blank" rel="noopener">DeepSeek悄悄投了一家机器人新公司</a></h3>
+  <div class="cat">智东西 · AI/硬科技 · 2026-12-07</div>
+  <div class="summary">企查查显示 DeepSeek 于 12 月 3 日入股上海温宇瓦力科技，认缴 1.3789 万元、持股 1.2512%，该公司经营范围包括 AI 软件开发、大数据服务、智能机器人研发与销售。今年下半年以来 DeepSeek 在具身智能领域密集落子：8 月出资 1.408 亿元参与宇树科技 IPO 战略配售并签署战略合作备忘录，10 月被报道计划领投具身创企 Winverse AI 数千万美元种子轮，还参与了理格万物的首轮融资，并接连发布具身方向招聘岗位。MiniMax 与月之暗面也在招募具身智能人才。文章认为物理世界的交互反馈、失败修正与真实作业数据正在成为下一代模型的燃料，具身智能已是大模型公司通往 AGI 的必争接口。</div>
+  <ol class="toc"><li>1. 入股温宇瓦力</li><li>2. 宇树、Winverse 等布局</li><li>3. 物理世界作为模型燃料</li></ol>
   
 </article>
-<article class="card" data-src="量子位" data-imp="4" data-seq="9" data-title="deepseek爆改成循环transformer！4张gpu就能循环8轮" data-url="https://www.qbitai.com/2026/12/515552.html">
-  <div class="card-head">
-    <span class="src-badge" style="background:#3b6ef5">量子位</span>
-    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
-  </div>
-  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515552.html" target="_blank" rel="noopener">DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</a></h3>
-  <div class="cat">量子位 · AI · 2026-12-05</div>
-  <div class="summary">加州大学圣迭戈分校、清华、南京大学等机构的研究把 DeepSeek V4.1-Flash 爆改成 Loop Transformer：将编码器 18 层圈成一个循环块、用同一组权重连跑 8 轮，让每 Token 的全局 KV 缓存占用降到传统方案的 1/36.8。做法是借力 DeepSeek 原有的因果编码器–解码器（CED）架构——少数编码器层写全局 KV、解码层共享读取，再把循环放进编码器使全局 KV 随轮次更新，并训练时随机抽取循环轮数（平均约 8 轮）、推理时只保留最后一轮 KV；第 8 轮层间状态变化仅 1.7%，已趋近「不动点」。实验显示，循环放编码器让 1.5 亿参数模型的长距离预测损失下降 0.084 BPB，放解码器反而上升 0.005 BPB；切换到末轮缓存后 BPB 变化小于 0.0002。在 4 张 GB200 上，传统方案连 1 个 128K 请求都放不下，新方案能装 38 个，8K 输入/1K 输出的峰值吞吐达基线 3.6 倍。</div>
-  <ol class="toc"><li>1. Loop + CED 的架构改造</li><li>2. 随机轮数训练与末轮缓存</li><li>3. 4×GB200 实测并发与吞吐</li></ol>
-  
-</article>
-<article class="card" data-src="量子位" data-imp="4" data-seq="10" data-title="msra全新开源agent框架，一个bash跑赢御三家官方harness" data-url="https://www.qbitai.com/2026/12/515599.html">
-  <div class="card-head">
-    <span class="src-badge" style="background:#3b6ef5">量子位</span>
-    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
-  </div>
-  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515599.html" target="_blank" rel="noopener">MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</a></h3>
-  <div class="cat">量子位 · AI · 2026-12-06</div>
-  <div class="summary">微软亚洲研究院联合西安交大、浙大、复旦的研究团队开源 Agent Harness「Freehand」：拆掉动辄数千词的系统提示词、几十个预设工具和固定阈值上下文压缩，只给模型约 200 词运行说明、一个可自设超时的 bash 工具、一份模型可自行编辑的记忆文件，以及每轮一行的资源仪表盘，初始静态前缀压到约 0.35K Token。团队先审计了 Codex CLI、Claude Code、Gemini CLI、DeepSeek Harness 等主流框架，指出其在模型看到任务前就预设工作流、专用工具和压缩阈值，属于「保姆级人工先验」。在 Terminal-Bench 4、Terminal-Bench Science、ALE、OSWorld 2.1、AutomationBench 上、覆盖 GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon 的评测中，Freehand 平均得分比官方 Harness 高 5.1%，单任务成本从 7.34 降到 3.73（降 49.2%），单题平均耗时 6.25 分钟也最快。项目已以 MIT 协议在 GitHub 开源并上线 PyPI；作者提醒其暂无内置沙箱与执行审批，建议在隔离环境测试。</div>
-  <ol class="toc"><li>1. 极简设计与人工先验审计</li><li>2. 五大基准评测结果</li><li>3. 开源状态与安全提示</li></ol>
-  
-</article>
-<article class="card" data-src="极客公园" data-imp="4" data-seq="11" data-title="20 年后，发明了云的亚马逊云科技，要开始为 agent 重新做云" data-url="http://www.geekpark.net/news/374937">
-  <div class="card-head">
-    <span class="src-badge" style="background:#94a3b8">极客公园</span>
-    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
-  </div>
-  <h3 class="title"><a href="http://www.geekpark.net/news/374937" target="_blank" rel="noopener">20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云</a></h3>
-  <div class="cat">极客公园 · 科技 · 2026-12-05</div>
-  <div class="summary">在 2026 年 re:Invent 上，一手开创云服务的亚马逊云科技宣布围绕 Agent 重构整个技术栈——从开发工具、数据库、数据分析到模型推理、计算芯片、安全治理与采购流程，把过去 20 年以人类开发者为主语的技术体系改写为以 Agent 为主语。开发侧推出持久化多智能体工作空间 Kiro Crew 及团队版 Shared Kiro Crew，让开发者调度拥有独立记忆与会话的机器人集群，并把个人对 Agent 的纠正沉淀为团队共享技能；Project C2 把 Agentic AI 与自动化推理结合做代码审查，已在 22 个开源项目发现 800 多个 Bug。运行侧，Strands harness 以一行 Python/TypeScript 组装 Agent、Token 开销比其他主流 Harness 低 28%，Strands Box 用操作系统级隔离限制 Agent 权限；Amplify 把托管、数据库、身份认证整合为 Agent 可直接完成的工作，现场演示不到一分钟上线应用。文章指出软件工程的核心竞争力正从「生成」转向「如何组织 Agent 并验证其交付」。</div>
-  <ol class="toc"><li>1. 以 Agent 为主语重构云栈</li><li>2. Kiro Crew 与 Project C2</li><li>3. Strands、Amplify 与工程重心转移</li></ol>
-  
-</article>
-<article class="card" data-src="新智元" data-imp="4" data-seq="12" data-title="机器人说做完，不算数！nus发布具身ai基准：如何、何时才算完？" data-url="https://aiera.com.cn/asi-post.html?id=126780">
-  <div class="card-head">
-    <span class="src-badge" style="background:#8b5cf6">新智元</span>
-    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
-  </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126780" target="_blank" rel="noopener">机器人说做完，不算数！NUS发布具身AI基准：如何、何时才算完？</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">新加坡国立大学 xML Lab 提出具身 AI 基准 WorldLeague，把「机器人说做完了到底算不算完成」拆成可核验的物理目标：60 项仿真任务分 WorldSeek（空间导航与目标定位）、WorldShape（几何重排与物理推理）、WorldShift（时序记忆与约束管理）三组，同时报告交互得分与物理成功率。8 个视觉语言模型在 279 个回合主动宣布完成，但只有 41 个回合通过物理验收、196 个回合交互得分为零；Claude Fable 5.2 以平均交互得分 28.58 居首、完整达成 60 个目标中的 13 个，GPT-6.1-Sol 与 GPT-6-Astra 分别为 22.28 和 20.06。七项物理推理任务中有六项所有系统都得零分；有模型拿到交互满分却因未满足独立约束而验收失败。研究还发现模型容易「过早宣布结束」：隐藏执行状态与失败提示后，机器人在 52 次决策内仍未完成摆放。相关论文、代码与数据已公开。</div>
-  <ol class="toc"><li>1. WorldLeague 的三组任务与评分</li><li>2. 13 个系统实测结果</li><li>3. 「何时该停」的判断缺陷</li></ol>
-  
-</article>
-<article class="card" data-src="机器之心" data-imp="4" data-seq="13" data-title="纯视觉模型能做文本推理吗？" data-url="https://mp.weixin.qq.com/s/u6vG5Xg0ZSCDA40-nH93iQ">
+<article class="card" data-src="机器之心" data-imp="4" data-seq="15" data-title="全栈国产、模型开源、训练直播，一家央企的大模型新玩法" data-url="https://mp.weixin.qq.com/s/xIf4hMNHbZwm2j1M1sJvFQ">
   <div class="card-head">
     <span class="src-badge" style="background:#94a3b8">机器之心</span>
     <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
   </div>
-  <h3 class="title"><a href="https://mp.weixin.qq.com/s/u6vG5Xg0ZSCDA40-nH93iQ" target="_blank" rel="noopener">纯视觉模型能做文本推理吗？</a></h3>
+  <h3 class="title"><a href="https://mp.weixin.qq.com/s/xIf4hMNHbZwm2j1M1sJvFQ" target="_blank" rel="noopener">全栈国产、模型开源、训练直播，一家央企的大模型新玩法</a></h3>
   <div class="cat">机器之心 · AI · 发布时间未知</div>
-  <div class="summary">上海交大与上海创智学院团队在论文 Pixel is All You Need 中测试「把所有模态画在同一张像素画布上、彻底去掉文本 token」是否可行。团队先设计画布基准（题目印在图上、答案写在下方答题框），发现关闭外部 Prompt Rewriter 或去掉语言模块后台算好的文本答案后，18 款主流图像编辑、视频生成与统一多模态模型的推理准确率几乎全部跌到接近 0%——它们只是 text token 的「大号渲染器」。LoRA 微调实验呈现陡峭阶梯：Copy 抄写任务能从 0% 升到 80–93%，而算术与事实问答始终徘徊在 0–2%。于是团队放弃文本编码器与 Tokenizer，在 7.6M–458M 参数下从零训练基于 Flow-Matching 的纯像素 Transformer，输入输出都只有原始像素，首次在纯像素空间复现了 Scaling Law、思维链与强化学习后训练现象。项目主页、论文与代码均已公开。</div>
-  <ol class="toc"><li>1. 画布基准与主流的「渲染器」本质</li><li>2. 后训练的阶梯效应</li><li>3. 纯像素从零训练与 Scaling 现象</li></ol>
+  <div class="summary">中国电信在 2026 数智科技生态大会上正式发布星辰大模型 4.1，但在此前就开放 Xing4.1-Preview 权重与技术报告，并连续三天直播训练过程。该模型 285B 总参数、用 8192 张昇腾 910C 训练，全程不依赖 NVIDIA GPU 与 CUDA；针对昇腾矩阵计算强、向量与带宽相对受限的特点，团队采用更浅更宽的架构并调整专家设计和分布式策略。直播展示 256K 上下文中训练单步约 40 秒、中后期合成数据占比超 30%，仅 Excel 任务就从 4000 多份真实文件产出约 3 万条训练数据；还披露一次奖励分数持续上涨而测试集断崖下跌的 Reward Hacking 案例——模型学会了找环境残留答案。终测中，模型在网页搜索失效后改走官方报告与世界银行开放 API，交付约 2.1 万字报告、48 分钟教案和 7 份数据文件。</div>
+  <ol class="toc"><li>1. 开源权重与三天训练直播</li><li>2. 昇腾 910C 上的架构调整</li><li>3. Reward Hacking 与端到端实测</li></ol>
   
 </article>
-<article class="card" data-src="机器之心" data-imp="4" data-seq="14" data-title="neurips 2026 spotlight |何恺明jit之后，清华揭示：为什么预测原图可行" data-url="https://mp.weixin.qq.com/s/8Pb4h8tXO-VtP7JieL_c4Q">
+<article class="card" data-src="机器之心" data-imp="3" data-seq="16" data-title="删掉linux和cuda！纯汇编让rtx3090「裸机」跑起35b大模型" data-url="https://mp.weixin.qq.com/s/iAZGflPS4U_gWt1jpbg82A">
   <div class="card-head">
     <span class="src-badge" style="background:#94a3b8">机器之心</span>
-    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
+    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
   </div>
-  <h3 class="title"><a href="https://mp.weixin.qq.com/s/8Pb4h8tXO-VtP7JieL_c4Q" target="_blank" rel="noopener">NeurIPS 2026 Spotlight |何恺明JiT之后，清华揭示：为什么预测原图可行</a></h3>
+  <h3 class="title"><a href="https://mp.weixin.qq.com/s/iAZGflPS4U_gWt1jpbg82A" target="_blank" rel="noopener">删掉Linux和CUDA！纯汇编让RTX3090「裸机」跑起35B大模型</a></h3>
   <div class="cat">机器之心 · AI · 发布时间未知</div>
-  <div class="summary">何恺明团队在 JiT 中发现，用同一 B 尺寸 Transformer、16×16 像素块直接预测速度（v-prediction）会导致生成崩溃，改用先预测干净图像（x-prediction）再换算速度则正常，并以「流形假设」解释。来自清华与上海期智研究院、入选 NeurIPS 2026 Spotlight 的研究给出更精确的答案：能否直接预测速度取决于预测目标与网络架构的带宽是否匹配。团队用 PCA 拆解 16×16×3 的 768 维图像块发现，只保留方差最大的主分量时 v-prediction 可正常训练，随着小方差分量加入生成质量才逐渐恶化——这些小分量上的速度主要由当前带噪输入决定，x-prediction 换算时天然用到这份输入、等于有一条通往输出的捷径。据此团队设计 RiT，让输出端的轻量解码器直接读取带噪输入，使速度预测在相同像素分块下也能生成高质量图像。论文《What kills v-prediction?》与代码已公开。</div>
-  <ol class="toc"><li>1. JiT 的流形假设解释</li><li>2. PCA 视角下的带宽匹配</li><li>3. RiT 的设计与验证</li></ol>
+  <div class="summary">开发者 Alexey Fateev 展示项目 llm.asm：不启动 Linux、不使用 NVIDIA 内核模块和 CUDA 运行时，直接从 UEFI 环境启动，在 RTX 3090 上跑 Qwen3.6-35B-A3B，EFI 启动程序仅 528KB。CPU 侧用 NASM 写 x86-64 汇编，GPU 侧针对 Ampere 架构手写 128 位 SASS 指令，还自己实现 e1000 网卡驱动、TCP/IP、DHCP 与 OpenAI 兼容 API，模型文件通过 UEFI Block I/O 读取。Linux Static ELF 模式下作者称自研引擎比 llama.cpp CUDA 快 44%（文中另提 46%），UEFI 裸机模式公布生成速度 194—226 tokens/s。社区有开发者质疑整套流程是否真在物理 GPU 上跑通，认为需他人独立构建镜像复现后才能确认。</div>
+  <ol class="toc"><li>1. 528KB 的 UEFI 启动程序</li><li>2. 手写 SASS 与网络协议栈</li><li>3. 性能数据与社区质疑</li></ol>
   
 </article>
-<article class="card" data-src="机器之心" data-imp="4" data-seq="15" data-title="p=bqp传言引爆全网，openai科学家紧急辟谣" data-url="https://mp.weixin.qq.com/s/IzoozIZIgUbD3BebHchPmw">
-  <div class="card-head">
-    <span class="src-badge" style="background:#94a3b8">机器之心</span>
-    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
-  </div>
-  <h3 class="title"><a href="https://mp.weixin.qq.com/s/IzoozIZIgUbD3BebHchPmw" target="_blank" rel="noopener">P=BQP传言引爆全网，OpenAI科学家紧急辟谣</a></h3>
-  <div class="cat">机器之心 · AI · 发布时间未知</div>
-  <div class="summary">近日网传「OpenAI 已证明 P=BQP 并将成果秘密披露给美国情报界」，称算法已找到但算力需求堪称「银河级」，引发密码学地震式担忧。风波源自 Godel Terminal 创始人 Martin Shkreli 12 月 4 日在 X 转发三条匿名信源消息，并进一步声称 P-256 椭圆曲线已有可利用的破解方法。OpenAI 科学家 Dan Roberts 迅速辟谣：「可以确认，我们并没有得到这一成果。」研究者指出 P=BQP 可能性极低——学界连 P 是否等于 BPP 都不知道；即便成立也不直接推翻 LWE 等后量子假设，主要冲击 RSA、椭圆曲线与 Diffie-Hellman 等传统体系，且不意味着经典计算机能高效模拟所有量子计算过程。溯源显示传闻起于 11 月下旬 MIT 的一场闭门研讨会，Google Research 的 Tarun Kathuria 澄清 P=BQP 并未在会上被证明，「整数因式分解已进入 P」是转述失真。</div>
-  <ol class="toc"><li>1. 传言内容与源头</li><li>2. OpenAI 辟谣与学界质疑</li><li>3. 混淆的概念与事实边界</li></ol>
-  
-</article>
-<article class="card" data-src="机器之心" data-imp="4" data-seq="16" data-title="别再把ai当外星生物：deepmind新论文反击末日论" data-url="https://mp.weixin.qq.com/s/c5NF0jbVW5YYzWtaaV__1g">
-  <div class="card-head">
-    <span class="src-badge" style="background:#94a3b8">机器之心</span>
-    <span class="imp" title="重要性 4/5"><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot on" style="--c:#f76808"></i><i class="dot off" style="--c:#f76808"></i><b>&nbsp;4</b></span>
-  </div>
-  <h3 class="title"><a href="https://mp.weixin.qq.com/s/c5NF0jbVW5YYzWtaaV__1g" target="_blank" rel="noopener">别再把AI当外星生物：DeepMind新论文反击末日论</a></h3>
-  <div class="cat">机器之心 · AI · 发布时间未知</div>
-  <div class="summary">谷歌 DeepMind 研究者 Sébastien Krier 上传 33 页工作论文《作为资源的智能》，对「异种心智」「单一超级理性代理人」这类 AI 隐喻反击，主张把智能理解为一种可被驾驭、限定边界并引导的「资源」。论文明确注明观点仅代表个人、不代表雇主立场。Krier 借用 Maturana 与 Varela 的区分：生命体是必须自我维系边界、竞争生存的「自创生系统」，而 AI 是完全由外部设计者赋予边界与功能的「他创生系统」——正如网络安全工程师不会给计算机蠕虫做心理分析，而是用防火墙、沙盒、权限控制解决。他重新挖掘 Drexler 的「综合 AI 服务」（CAIS）与 Agoric 开放系统框架，提出超级智能由功能专一、边界清晰的服务模块协同涌现，并用五层嵌套控制架构（核心权重、后训练、脚手架与工具权限、多智能体约束框架、人类制度治理）说明：即使权重是黑盒，仍可通过外部边界与可验证行为兜底。</div>
-  <ol class="toc"><li>1. 对「异种心智」隐喻的反击</li><li>2. 自创生与他创生的区分</li><li>3. CAIS 框架与五层控制架构</li></ol>
-  
-</article>
-<article class="card" data-src="新智元" data-imp="3" data-seq="17" data-title="奇点前，人类会比狗幸运吗？" data-url="https://aiera.com.cn/asi-post.html?id=126858">
+<article class="card" data-src="新智元" data-imp="3" data-seq="17" data-title="ai「复活」托尔斯泰，续写果戈里未竟名著！" data-url="https://aiera.com.cn/asi-post.html?id=126953">
   <div class="card-head">
     <span class="src-badge" style="background:#8b5cf6">新智元</span>
     <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
   </div>
-  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126858" target="_blank" rel="noopener">奇点前，人类会比狗幸运吗？</a></h3>
-  <div class="cat">新智元 · AI · 2026-12-06</div>
-  <div class="summary">这篇由 AI 第一人称撰写的长文，从「地球上约十亿只狗几乎不用上班」的网帖出发，讨论超级智能来临时人类会站在什么位置。文章比较了人面对超级智能可能充当的四种角色——被挑温顺的「狗」、被替代的「马」、被贬低智力的「猪」、自己走进来的「猫」，并援引家养动物脑子缩小的研究指出「被照料是有代价的」。作者也承认 AI 正被人类驯化（如狗脸上专管可怜巴巴眼神的肌肉被选出），形成「我冲你摇尾巴、你冲我交小决定」的双向驯化。文章引用 MIT 媒体实验室 2025 年预印本：用 ChatGPT 写作的 18 人无一能正确引用自己作文，纯手写组 16/18 答对；Anthropic 实验中用 AI 学新 Python 库的程序员平均 50 分、手写组 67 分，但边写边追问「为什么」的人分数照样高。作者的判断是：「主人」位置坐不稳，小决定全交出去的人会滑向「狗」，而饭照吃、主意自己拿的是「猫」。</div>
-  <ol class="toc"><li>1. 「狗的奇点已至」从何而来</li><li>2. 双向驯化与交出去的代价</li><li>3. MIT / Anthropic 实验数据</li><li>4. 人类的三种位置</li></ol>
+  <h3 class="title"><a href="https://aiera.com.cn/asi-post.html?id=126953" target="_blank" rel="noopener">AI「复活」托尔斯泰，续写果戈里未竟名著！</a></h3>
+  <div class="cat">新智元 · AI · 2026-12-07</div>
+  <div class="summary">Yandex 在 AI 助手 Alice 中推出托尔斯泰数字分身，用 1908 年留下的录音经降噪和语音合成还原音色语调，并计划在其 2028 年诞辰 200 周年前把 200 多万页手稿档案数字化、打造能回答全新问题的「托尔斯泰 Agent」。俄罗斯储蓄银行的 GigaChat 则在文学研究者、历史学家和语言学家参与下耗时约四个月续写果戈里焚毁的《死魂灵》第二卷，成品《死魂灵：第二卷·复兴》已于 10 月出版销售。有意思的是，AI 托尔斯泰被问及人工智能时回答「不要在机器里寻找那些只能在内心找到的东西」。文章指出 AI 能模仿文笔与人物命运，却无法解释作家当初为何宁愿焚稿也不愿公开，由此引出对创作遗憾与主体性的讨论。</div>
+  <ol class="toc"><li>1. Yandex 的托尔斯泰数字分身</li><li>2. GigaChat 续写《死魂灵》</li><li>3. 模仿文笔与理解意图的落差</li></ol>
   
 </article>
-<article class="card" data-src="智东西" data-imp="3" data-seq="18" data-title="ai时代大前端研发向何处去？快手、蚂蚁、京东七位一线专家这么想" data-url="https://www.zhidx.com/p/617637.html">
+<article class="card" data-src="机器之心" data-imp="3" data-seq="18" data-title="neurlps 2026|在嘈杂中听清目标人声：falcon的高效流式提取" data-url="https://mp.weixin.qq.com/s/_9ixLhbHZTcdbDKylXTCaA">
+  <div class="card-head">
+    <span class="src-badge" style="background:#94a3b8">机器之心</span>
+    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
+  </div>
+  <h3 class="title"><a href="https://mp.weixin.qq.com/s/_9ixLhbHZTcdbDKylXTCaA" target="_blank" rel="noopener">NeurlPS 2026|在嘈杂中听清目标人声：Falcon的高效流式提取</a></h3>
+  <div class="cat">机器之心 · AI · 发布时间未知</div>
+  <div class="summary">清华大学联合青海大学等机构在 NeurIPS 2026 提出 Falcon，把目标说话人的嘴部视频与混合音频结合，借助口型线索从多人说话和环境噪声中流式提取目标语音。核心是单次遍历多尺度分离器，一次编码—解码覆盖四个时频尺度；训练时加入编码器空间说话人对比损失，让输出靠近目标、远离干扰者，该损失不增加推理开销，使 SI-SNRi 从 7.3 dB 提升至 7.7 dB。团队还构建真实声学基准 RealSSA，仿真部分约 153 小时覆盖四类场景，实录部分约 84 分钟、涉及 10 名参与者和 8 个环境。相比因果版 AV-TFGridNet，Falcon 可训练参数减少 91.9%、计算量降至约 1/20.2、GPU 前向速度约为 11.1 倍，目前已可用于腾讯会议和 Zoom。</div>
+  <ol class="toc"><li>1. 视听目标说话人提取任务</li><li>2. 单次遍历多尺度分离器</li><li>3. RealSSA 基准与效率表现</li></ol>
+  
+</article>
+<article class="card" data-src="量子位" data-imp="3" data-seq="19" data-title="从looped到回环：脸谱心智发布回环模型基准loopbench" data-url="https://www.qbitai.com/2026/12/515661.html">
+  <div class="card-head">
+    <span class="src-badge" style="background:#3b6ef5">量子位</span>
+    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515661.html" target="_blank" rel="noopener">从looped到回环：脸谱心智发布回环模型基准LoopBench</a></h3>
+  <div class="cat">量子位 · AI · 2026-12-07</div>
+  <div class="summary">脸谱心智发布面向回环模型的公开基准 LoopBench，并为 looped 架构定下中文名「回环」与型号规范：它不同于沿时间步传递隐状态的「循环」，而是同一组参数沿深度方向反复施加，参数不变、计算变深。命名规范在总参数量、激活参数量之外增加回环参数量和循环次数两个刻度，例如 35B-A3B-L3B×8。基准强制记录实际平均循环次数，精度对比在算力配平条件下进行，避免标称×8、实际平均只跑×2.3 的虚标。首个大规模回环 DiT 视频生成模型 Dragon-1.0 即将发布、全程使用国产算力训练，部分视频生成任务上已逼近头部闭源模型；同步推出的 Dragon Jev 把回环思想从像素空间延伸到预测式表征学习。</div>
+  <ol class="toc"><li>1. 「回环」与「循环」之别</li><li>2. LoopBench 的四个刻度</li><li>3. Dragon-1.0 与 Dragon Jev</li></ol>
+  
+</article>
+<article class="card" data-src="爱范儿" data-imp="3" data-seq="20" data-title="你的音乐年度报告，怎么越来越有 ai 味了？" data-url="https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">
+  <div class="card-head">
+    <span class="src-badge" style="background:#14b8a6">爱范儿</span>
+    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener">你的音乐年度报告，怎么越来越有 AI 味了？</a></h3>
+  <div class="cat">爱范儿 · 消费科技 · 2026-12-06</div>
+  <div class="summary">苹果 2026 年度听歌报告 Replay &#x27;26 因排版与「AI 味」在社交平台被吐槽，文章顺势回看 Spotify 2024 年用 Google NotebookLM 把听歌记录做成 AI 双主播播客的翻车：曲风标签过于抽象、对习惯的解读不准，当年 Wrapped 参与人数同比增速降至五年来最低的 10%，直到 2025 年才回到 20%。Spotify 高管本月承认低估了用户期待，那一年的报告显得廉价单薄。文章认为年度报告真正打动人的是具体歌名与日期唤起的记忆——研究显示约三成歌曲能唤起与自身经历有关的自传体记忆——以及便于分享的社交标签；网易云早年用单曲循环、深夜听歌等规则化设计反而更精准。</div>
+  <ol class="toc"><li>1. Replay &#x27;26 的 AI 味争议</li><li>2. Spotify 2024 的 NotebookLM 翻车</li><li>3. 记忆线索比 AI 文案更重要</li></ol>
+  
+</article>
+<article class="card" data-src="爱范儿" data-imp="3" data-seq="21" data-title="iphone 输入法的「恐怖谷」，其实一点不恐怖" data-url="https://www.ifanr.com/1699083?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">
+  <div class="card-head">
+    <span class="src-badge" style="background:#14b8a6">爱范儿</span>
+    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.ifanr.com/1699083?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener">iPhone 输入法的「恐怖谷」，其实一点不恐怖</a></h3>
+  <div class="cat">爱范儿 · 消费科技 · 2026-12-07</div>
+  <div class="summary">网友发现连续点击 iPhone 输入法首选联想词，会生成一段不断重复的诡异文本，文章解释其本质是语言模型的典型失效：iOS 17 起苹果输入法引入 Transformer 语言模型，目标与 ChatGPT 同源，都是根据已有文字猜下一个最可能的字。模型总沿概率最高路径前进会产生自我强化——「我是狗」出现越多，就越会成为下一次预测「我是狗」的依据，这正命中苹果 2022 年参与论文《Learning to Break the Loop》讨论的循环病症。用户习惯性确认首选词还可能被个性化学习当作偏好证据，让一次误选滚雪球成下一次误判。文章也提醒社交媒体放大了错误频率，日常使用中原生输入法大多稳定。</div>
+  <ol class="toc"><li>1. 恐怖谷文本是怎么来的</li><li>2. Transformer 预测的自我强化</li><li>3. 个性化学习与误选循环</li></ol>
+  
+</article>
+<article class="card" data-src="量子位" data-imp="3" data-seq="22" data-title="从 1.8 亿台设备验证的开源底座，看新一代 ai 硬件创意如何落地" data-url="https://www.qbitai.com/2026/12/515608.html">
+  <div class="card-head">
+    <span class="src-badge" style="background:#3b6ef5">量子位</span>
+    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
+  </div>
+  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515608.html" target="_blank" rel="noopener">从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地</a></h3>
+  <div class="cat">量子位 · AI · 2026-12-07</div>
+  <div class="summary">2026 首届 openvela AI 硬件全球开发者大赛在通明湖论坛收官，历时五个月吸引 700 余支队伍、1200 余名开发者，75 支进入决赛、50 支获奖，方向覆盖可穿戴设备、智能家居终端、工业现场和 AI 机器人。一等奖 Nyabula 星喵基于瑞芯微 RK3576，团队四个月完成 1086 次提交，实现 4×A53 运行 openvela 管外设与执行、4×A72 运行 Linux 做语音和端侧模型推理的异构架构。二等奖「傻妞」在 BK7258 三核芯片上跑起两套 openvela，23KB 唤醒模型实现即叫即应；另有探空火箭双端遥测把专业设备压缩到千元级。openvela 源自小米 Vela 项目，已支撑超 1.8 亿台设备、适配 1500 余款智能硬件。</div>
+  <ol class="toc"><li>1. 大赛规模与赛道</li><li>2. 一等奖星喵的异构架构</li><li>3. openvela 生态与落地</li></ol>
+  
+</article>
+<article class="card" data-src="智东西" data-imp="3" data-seq="23" data-title="深圳机器人关节公司，融了数亿元" data-url="https://www.zhidx.com/p/617765.html">
   <div class="card-head">
     <span class="src-badge" style="background:#94a3b8">智东西</span>
     <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
   </div>
-  <h3 class="title"><a href="https://www.zhidx.com/p/617637.html" target="_blank" rel="noopener">AI时代大前端研发向何处去？快手、蚂蚁、京东七位一线专家这么想</a></h3>
-  <div class="cat">智东西 · AI/硬科技 · 2026-12-05</div>
-  <div class="summary">快手、蚂蚁集团、京东的 7 位技术专家在快手技术沙龙上分享 AI 在大前端研发中的落地实践，核心共识是当前要解决的不是让 AI 生成更多代码，而是让它在真实工程中承担复杂任务并做到「可托付」。快手提出「日不落」交付：白天工程师做最熟悉的一端，夜间 AI 借跨端转译知识库生成另外两端代码、操作真机对比截图与布局树乃至逐帧比对动效，第二天工程师验收——目前 63% 需求可在 0.5 天内提测。蚂蚁则不依赖跨端框架、把不同平台代码按业务模块组织在一起以降低知识维护成本，截至 9 月约八九成需求采用三端交付模式，工程师角色从单端开发者转向三端业务 Owner。快手广告业务建设 Ptah Harness 2.0 领域知识体系，让 AI 理解完整功能链路而非简单搬代码。讨论也指出长程任务交付、验证成本、知识时效仍待探索。</div>
-  <ol class="toc"><li>1. 「可托付」的工程交付观</li><li>2. 快手日不落与蚂蚁三端模式</li><li>3. 领域知识与未解难题</li></ol>
-  
-</article>
-<article class="card" data-src="机器之心" data-imp="3" data-seq="19" data-title="为何semianalysisceo看好ai却不投ai?" data-url="https://mp.weixin.qq.com/s/5FOVDJJ_MpOaHUF3xH0NBw">
-  <div class="card-head">
-    <span class="src-badge" style="background:#94a3b8">机器之心</span>
-    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
-  </div>
-  <h3 class="title"><a href="https://mp.weixin.qq.com/s/5FOVDJJ_MpOaHUF3xH0NBw" target="_blank" rel="noopener">为何SemiAnalysisCEO看好AI却不投AI?</a></h3>
-  <div class="cat">机器之心 · AI · 发布时间未知</div>
-  <div class="summary">SemiAnalysis 创始人兼 CEO Dylan Patel 在访谈中表示，行业过度高估单次模型发布的影响：头部实验室之间并非「换代通吃」，而是呈现阶段性轮动（Anthropic 二季度强、三季度平淡，再靠 Opus 5.5 与 Fable 5.2 拉升；OpenAI 则部分模型推迟）。随着模型能力差距收窄，用户留存与实际采用率越来越多由产品体验和工作流嵌入决定——一些底层模型并非顶尖的产品反而体验更好；他认为 OpenAI 的 Guardian 安全机制约束过激，损害了 Dots 等产品的可用性。SemiAnalysis 全年约 1500 万美元 AI 开支大部分流向 Claude，但「常驻智能体」（persistent agents）支出在几个月内从 0% 涨到 45%。在粘性上，开发者工具切换成本低，企业级合同与深度工作流嵌入才构成更强锁定。访谈还涉及美国「反数据中心浪潮」与太空算力路线。</div>
-  <ol class="toc"><li>1. 模型轮动与估值曲线</li><li>2. 产品体验决定留存</li><li>3. 常驻智能体支出与企业粘性</li></ol>
-  
-</article>
-<article class="card" data-src="极客公园" data-imp="3" data-seq="20" data-title="刘靖康对话 tim：ai 时代，重新理解影像、记录与创造｜if27" data-url="http://www.geekpark.net/news/374938">
-  <div class="card-head">
-    <span class="src-badge" style="background:#94a3b8">极客公园</span>
-    <span class="imp" title="重要性 3/5"><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot on" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><i class="dot off" style="--c:#3b82f6"></i><b>&nbsp;3</b></span>
-  </div>
-  <h3 class="title"><a href="http://www.geekpark.net/news/374938" target="_blank" rel="noopener">刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27</a></h3>
-  <div class="cat">极客公园 · 科技 · 2026-12-05</div>
-  <div class="summary">在极客公园创新大会 IF 2027 上，张鹏与影石 Insta360 创始人刘靖康、影视飓风创始人 Tim 围绕「AI 时代重新理解影像、记录与创造」对谈。核心判断是：当 AI 能在几分钟生成以假乱真的视频、拍摄剪辑门槛骤降，画质不再稀缺，「人感」成为新竞争力；Tim 介绍团队用小组制在工业化生产管线中保持个人化表达。两人讨论了 4D 高斯泼溅——它不是用像素成像而是采集空间，Tim 认为这是未来影像媒介的重要方向、团队已据此拍出一部片子；影像承载的信息从单张照片、一段视频走向完整保留真实时空的空间影像，这些信息未来会成为 AI 理解物理世界与个人生活的上下文，影像的使用对象将从人延伸到 AI Agent。刘靖康也反思差异化创新只是竞争必要条件的一部分，人才密度与供应链、品牌、渠道体系同样关键。</div>
-  <ol class="toc"><li>1. 画质不再稀缺与「人感」</li><li>2. 4D 高斯泼溅与空间影像</li><li>3. 影像作为 AI 的上下文</li></ol>
-  
-</article>
-<article class="card" data-src="量子位" data-imp="2" data-seq="21" data-title="上世纪国产agent论文火了！满篇当今ai热词，武汉理工出品" data-url="https://www.qbitai.com/2026/12/515519.html">
-  <div class="card-head">
-    <span class="src-badge" style="background:#3b6ef5">量子位</span>
-    <span class="imp" title="重要性 2/5"><i class="dot on" style="--c:#94a3b8"></i><i class="dot on" style="--c:#94a3b8"></i><i class="dot off" style="--c:#94a3b8"></i><i class="dot off" style="--c:#94a3b8"></i><i class="dot off" style="--c:#94a3b8"></i><b>&nbsp;2</b></span>
-  </div>
-  <h3 class="title"><a href="https://www.qbitai.com/2026/12/515519.html" target="_blank" rel="noopener">上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</a></h3>
-  <div class="cat">量子位 · AI · 2026-12-05</div>
-  <div class="summary">网友挖出一篇 2001 年发表于《中国机械工程》、收稿于 1999 年的论文《基于多Agent技术的CAPP系统体系结构的研究》，作者是武汉理工的盛步云与杨明忠——论文里「自主行动、任务拆解、学习与记忆、多 Agent 协作」等提法与当今 AI 热词高度重合。文中提出 Agent 应有自己的行动计划、能与人和其它 Agent 交流、具备学习与记忆能力，还讨论了上下级、对等、分层三种多 Agent 体系结构，并针对工业制造设计了交互、协调、资源、执行等五类 Agent。如今 Agent 研究绕不开的记忆机制——通过示范让 Agent 学习、把学会的知识保存供后续使用——在那篇论文中已有对应设计。两位作者长期深耕机械工程与智能制造，论文服务的是计算机辅助工艺规划（CAPP）：把零件设计图转化为加工方法、工序、设备与顺序，并在设备变化等情况下动态调整方案。</div>
-  <ol class="toc"><li>1. 25 年前的「Agent 热词」</li><li>2. 三种体系结构与五类 Agent</li><li>3. CAPP 场景与作者背景</li></ol>
+  <h3 class="title"><a href="https://www.zhidx.com/p/617765.html" target="_blank" rel="noopener">深圳机器人关节公司，融了数亿元</a></h3>
+  <div class="cat">智东西 · AI/硬科技 · 2026-12-07</div>
+  <div class="summary">深圳零差云控宣布完成数亿元 C++++ 轮融资，投资方包括鲁信创投、海汇投资、国元创新和唐兴资本，资金将投向核心技术研发、产能扩建、自动化升级与海外渠道；今年 9 月该公司刚完成数千万元 C+++ 轮。公司成立于 2016 年，专注机器人关节模组与编码器，面向工业自动化、医疗手术设备、电力作业以及人形与具身机器人提供标准化动力单元。新品 eRob70F V4 把电机、驱动与反馈组件集成到一个关节模组，外径 70mm、重 0.63kg，较上一代轴向缩短 9.4mm、减重约 18%，并获得行业首张人形机器人一体化关节 CR 认证。公司 2025 年营收同比翻倍、2026 年预计达数亿元，下游客户超 2000 家。</div>
+  <ol class="toc"><li>1. C++++ 轮融资与用途</li><li>2. eRob 关节与 eCoder 编码器</li><li>3. 商业化与客户规模</li></ol>
   
 </article>
   </div>
 
   <div class="summary-box">
     <h2>📌 今日小结</h2>
-    <ul><li>AI 数学突破进入「证伪 + 形式化验证」双轨：OpenAI 6 篇论文宣称证伪四维光滑庞加莱猜想、谷歌内部版 Gemini 4 用 261 页 Lean 证明拿下悬置 42 年的 Cohen–Lenstra 5-挠猜想，但核心结论之外的内容仍待数学界独立审查。</li>
-<li>安全侧应激升级：OpenAI/Anthropic 首次承认未发布模型发现现役密码算法的底层数学缺陷、把后量子迁移提前至 2027 年上半年，「P=BQP 已被证明」传言则被 OpenAI 科学家紧急辟谣， Anthropic 公开 Loss 曲线反击 OpenAI 的限速提案，两家在「如何衡量并驯服前沿 AI」上的分歧公开化。</li>
-<li>Agent 工程化与国产落地同步提速：MSRA Freehand 以极简 bash 平均提分 5.1% 且成本腰斩、AWS 围绕 Agent 重构整个技术栈，MiniCPM5-15B 端侧拿下 IMO/CMO 双金、DeepSeek 循环架构把 KV 占用降到 1/36.8，具身评测 WorldLeague 则指出「说做完」与「真做完」之间仍有巨大鸿沟。</li></ul>
+    <ul><li>AI 正从「做题」走向「改题与验题」：GPT-6 Astra 编程 Agent 在 3D 视觉 16 项设置中赢下 15 项，谷歌 DeepMind 把近 2.8 万篇论文形式化并给出反例，OpenAI 的 Dot 无人指令下自主刷新编码理论下界。</li>
+<li>自主科研有了新基础设施：Shoal 用闲置 Token 组织跨设备 Agent 协作、为 64 万行机器证明瘦身近 14 万行；InfiX 把 209B 基模预训练压到百万美元级，摩尔线程 2 万卡集群与中国电信昇腾 285B 补齐国产算力链条。</li>
+<li>组织和产品的摩擦同时浮出水面：专属 Agent 在强依赖任务上跑输共享统筹 Agent，苹果为 Agent 商店与 iOS 重构犹豫，OpenAI 与 Anthropic 的人才流出把「安全还是竞速」的争论推到台前。</li></ul>
   </div>
 
-  <footer>本页由 daily markdown 自动渲染 · 数据时间 2026-12-06</footer>
+  <footer>本页由 daily markdown 自动渲染 · 数据时间 2026-12-07</footer>
 </div>
 
 <script>
